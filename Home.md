@@ -99,5 +99,17 @@ The temperature reading from the LM35 sensor is displayed on the LCD screen and 
 </pre>
 
 <h2> Compiling the Project With AVR </h2>
+<p>Assuming AVR and python are properly installed on the system, perform the following steps:</p>
+<ol>
+    <li><b>Open a Command Prompt Terminal</b></li>
+    <li><b>Go Into the Directory of the Source Code Using the </b><i>cd</i> <b>Command</b></li>
+    <li><b>Find the COM Port the Arduino is Connected to Using the Arduino IDE</b></li>
+    <li><b>Execute the Following Python Command</b></li>
+    <blockquote>
+        <i>*Assuming the microcontroller is connected to com3*</i>
+        <pre><code>python compile_script.py 4 com3</code></pre>
+    </blockquote>
+</ol>
+
 
 <h2> Video Demonstration </h2>
