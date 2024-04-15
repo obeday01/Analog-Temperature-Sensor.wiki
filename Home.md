@@ -108,7 +108,7 @@ The temperature reading from the LM35 sensor is displayed on the LCD screen and 
     <blockquote>
         <i>*Assuming the microcontroller is connected to com3*</i>
         <br></br>
-        <i>*Make sure the path_win_avr variable in the python script is pointing to where avr is installed*</i>
+        <i>*Make sure the path_win_avr variable in the python script is correctly pointing to where avr is installed*</i>
         <pre><code>python compile_script.py 4 com3</code></pre>
     </blockquote>
 </ol>
