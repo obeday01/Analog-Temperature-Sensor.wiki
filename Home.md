@@ -107,6 +107,8 @@ The temperature reading from the LM35 sensor is displayed on the LCD screen and 
     <li><b>Execute the Following Python Command</b></li>
     <blockquote>
         <i>*Assuming the microcontroller is connected to com3*</i>
+        <br></br>
+        <i>*Make sure the path_win_avr variable in the python script is pointing to where avr is installed*</i>
         <pre><code>python compile_script.py 4 com3</code></pre>
     </blockquote>
 </ol>
@@ -117,8 +119,8 @@ After successfully compilation, the system should behave like <a href="https://w
 <h2> Resources </h2>
 <ul>
     <li><a href="https://www.ti.com/lit/ds/symlink/lm35.pdf?ts=1709502402457&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252Fja-jp%252FLM35">LM35 Datasheet</a></li>
-    <li><a href="https://kinsta.com/knowledgebase/install-python">How to Install Python</a></li>
-    <li><a href="https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf">ATMEGA328P Datasheet</a></li>
+    <li><a href="https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf">ATmega328P Datasheet</a></li>
     <li><a href="https://tinusaur.com/guides/avr-gcc-toolchain/">AVR Toolchain Installation Guide</a></li>
     <li><a href="https://www.ladyada.net/learn/avr/index.html">Basic AVR Tutorial</a></li>
+    <li><a href="https://kinsta.com/knowledgebase/install-python">How to Install Python</a></li>
 </ul>
