@@ -113,3 +113,12 @@ The temperature reading from the LM35 sensor is displayed on the LCD screen and 
 
 <h2> Video Demonstration </h2>
 After successfully compilation, the system should behave like <a href="https://www.youtube.com/watch?v=5PC8ZUvkZkM">this</a>.
+
+<h2> Resources </h2>
+<ul>
+    <li><a href="https://www.ti.com/lit/ds/symlink/lm35.pdf?ts=1709502402457&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252Fja-jp%252FLM35">LM35 Datasheet</a></li>
+    <li><a href="https://kinsta.com/knowledgebase/install-python">How to Install Python</a></li>
+    <li><a href="https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7810-Automotive-Microcontrollers-ATmega328P_Datasheet.pdf">ATMEGA328P Datasheet</a></li>
+    <li><a href="https://tinusaur.com/guides/avr-gcc-toolchain/">AVR Toolchain Installation Guide</a></li>
+    <li><a href="https://www.ladyada.net/learn/avr/index.html">Basic AVR Tutorial</a></li>
+</ul>
