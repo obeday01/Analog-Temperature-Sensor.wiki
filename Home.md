@@ -111,5 +111,5 @@ The temperature reading from the LM35 sensor is displayed on the LCD screen and 
     </blockquote>
 </ol>
 
-
 <h2> Video Demonstration </h2>
+After successfully compilation, the system should behave like <a href="https://www.youtube.com/watch?v=5PC8ZUvkZkM">this</a>.
