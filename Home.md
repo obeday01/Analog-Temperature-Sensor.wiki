@@ -19,6 +19,6 @@ This repository presents a comprehensive solution for interfacing with the LM35 
 </ul>
 
 <h3> Wiring </h3>
-![image](https://github.com/obeday01/Analog-Temperature-Sensor/assets/95976933/33eab103-cff9-4ac8-818d-b5363fb8daa6)
+![image](https://github.com/obeday01/Analog-Temperature-Sensor/assets/95976933/50abf0d8-0011-4535-be3a-2b9bb870c396)
 
 <h2> Video Demonstration </h2>
