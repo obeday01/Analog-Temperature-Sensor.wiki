@@ -1,1 +1,3 @@
-Welcome to the Analog-Temperature-Sensor wiki!
+<div style="text-align:center;">
+    <h3>LM35 Analog Temperature Sensor</h3>
+</div>
