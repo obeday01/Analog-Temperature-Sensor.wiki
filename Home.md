@@ -106,9 +106,9 @@ The temperature reading from the LM35 sensor is displayed on the LCD screen and 
     <li><b>Find the COM Port the Arduino is Connected to Using the Arduino IDE</b></li>
     <li><b>Execute the Following Python Command</b></li>
     <blockquote>
-        <i>*Assuming the microcontroller is connected to com3*</i>
-        <br></br>
         <i>*Make sure the path_win_avr variable in the python script is correctly pointing to where avr is installed*</i>
+        <br></br>
+        <i>*Assuming the microcontroller is connected to com3*</i>
         <pre><code>python compile_script.py 4 com3</code></pre>
     </blockquote>
 </ol>
